@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevOps</title>
+    <link rel="icon" href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQyOmgHy-gFRy4k6amcGVJpIUJ0RhLLyZ7DqA&s.png" type="image/png">
+
+    <style>
+        body { 
+            background-color: lightgray;
+            margin: 0;
+            font-family: Arial, sans-serif;
+            display: flex;
+        }
+             { margin font-family Arial, sans-serif background-color #f4f5f7 
+        .container max-width: 1000px;
+         margin: 0 auto;
+         padding: 20px; }
+
+        /* Seção Hero */
+        .devops-hero-section {
+            background-image: url('http://googleusercontent.com/image_collection/image_retrieval/10432563849129571892_0'); height: 800px;
+            background-size: 100% auto; 
+            background-position: 0 0;
+            min-height: 300px;
+            padding: 20px;
+            position: relative;
+            color: white; 
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        /* Overlay e Z-index */
+        .devops-hero-section::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background-color: rgba(0, 0, 0, 0.4); 
+            z-index: 1; 
+        }
+
+        .top-bar, .hero-content {
+            position: relative;
+            z-index: 2;
+        }
+
+        /* Barra Superior */
+        .top-bar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 30px; 
+        }
+
+        .logo-link {
+            color: white;
+            text-decoration: none;
+            font-size: 1.1em;
+            font-weight: bold;
+        }
+
+        .top-cta-link {
+            background-color: #0052CC; 
+            color: white;
+            padding: 8px 15px;
+            text-decoration: none;
+            border-radius: 4px;
+            font-weight: bold;
+            border: 1px solid #0052CC;
+        }
+
+        /* Conteúdo Central */
+        .hero-content {
+            text-align: center;
+            max-width: 700px;
+            margin: auto;
+            padding: 20px 0;
+        }
+
+        .hero-content h1 {
+            font-size: 2.2em;
+            margin-bottom: 10px;
+            font-weight: 500;
+        }
+
+        .hero-content p {
+            font-size: 1.1em;
+            opacity: 0.9;
+            margin-bottom: 25px;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background-color: #0052CC; 
+            color: white;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 4px;
+            font-weight: bold;
+            transition: background-color 0.3s;
+        }
+        .cta-button:hover {
+            background-color: #0042a3;
+        }
+        
+        .article-content {
+            background-color: white;
+            padding-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <header class="devops-hero-section">
+        <div class="top-bar">
+            <a href="#" class="logo-link">DevOps</a> 
+        </div>
+        
+        <div class="hero-content">
+            <h1>Experimente a Cultura DevOps</h1>
+            <p>Melhore a experiência do desenvolvedor, catalogue todos os serviços e aumente a integridade do software.</p>
+        </div>
+    </header>
+
+    <main class="article-content">
+        <div class="container">
+        </div>
+    </main>
+    <div>
+        <style>
+        /* ----- LAYOUT ----- */
+        .container {
+            display: flex;
+            width: 100%;
+        }
+
+        .content {
+            flex: 1;
+            padding: 30px;
+        }
+
+        /* ----- SIDEBAR À DIREITA ----- */
+        .sidebar {
+            width: 260px;
+            padding: 20px;
+            border-left: 1px solid #ddd; /* linha separando */
+            height: 100vh;
+            position: sticky;
+            top: 0;
+            overflow-y: auto;
+        }
+
+        .section {
+            margin-bottom: 30px;
+        }
+
+        .section h3 {
+            font-size: 18px;
+            margin-bottom: 10px;
+            color: #222;
+        }
+
+        .section ul {
+            list-style: none;
+            padding-left: 10px;
+        }
+
+        .section ul li {
+            margin: 6px 0;
+        }
+
+        .section ul li a {
+            text-decoration: none;
+            color: #0052CC;
+            font-size: 15px;
+        }
+
+        .section ul li a:hover {
+            text-decoration: underline;
+        }
+
+        /* ----- TÍTULOS DAS SEÇÕES ----- */
+        h2 {
+            margin-top: 70px;
+            scroll-margin-top: 80px; /* deixa o título visível ao clicar */
+        }
+        footer{
+            width: 100%;
+            height: 100px;
+            background-color: rgb(170, 168, 168);
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+
+        <!-- ---------- CONTEÚDO PRINCIPAL ---------- -->
+        <div class="content">
+            <h1>O que é DevOps?</h1>
+            <p>DevOps é um conjunto de práticas, princípios culturais e ferramentas que integram Desenvolvimento (Dev) e Operações (Ops)
+para acelerar a entrega de software com qualidade, segurança e confiabilidade. Não é apenas uma função ou cargo é
+um modelo de cultura organizacional apoiado por automação e processos contínuos.<br>
+   <img src="https://t3.ftcdn.net/jpg/02/60/42/82/360_F_260428264_7nU3AJOgVxMb3f2e3yMJo9OF0BVD9hB6.jpg" alt="imagem"></p>
+
+            <h2 id="principios">Princípios de DevOps</h2>
+            <p>Em uma equipe de DevOps, desenvolvedores e operações de TI trabalham em colaboração durante todo o ciclo de vida do
+produto, a fim de aumentar a velocidade e a qualidade da implementação do software. É uma nova forma de trabalhar, uma
+mudança cultural que tem grandes implicações para as equipes e as empresas em que elas trabalham. Com o modelo de
+DevOps, as equipes de desenvolvimento ferramentas para automatizar e acelerar processos, o que ajuda a aumentar,
+operações não ficam mais fragmentadas. Às vezes, essas duas equipes se unem em uma só, com os engenheiros trabalhando
+em todo o ciclo de vida do aplicativo — desde desenvolvimento e testes até implementação e operações — e adquirindo uma série
+de habilidades multidisciplinares. As equipes de DevOps usam confiabilidade. Uma cadeia de ferramentas de DevOps ajuda
+as equipes a abordar importantes fundamentos do DevOps, incluindo integração contínua, entrega contínua, automação e
+colaboração. Às vezes, os valores do DevOps são aplicados a outras equipes além do desenvolvimento.</p>
+     <img src="https://www.manageengine.com/products/service-desk/images/devops-pipeline.png" alt="imagem" width="700">
+</p>
+
+            <h2 id="estruturas">Estruturas de DevOps</h2>
+            <p>DevOps é um conjunto de práticas que integra desenvolvimento (Dev) e operações (Ops) para acelerar entregas, aumentar a qualidade dos sistemas e tornar os processos mais colaborativos. Para que isso funcione, algumas estruturas organizacionais costumam ser adotadas. Elas definem como as equipes trabalham, se comunicam e compartilham responsabilidades.<br>
+
+1. Estrutura Colaborativa (Dev + Ops integrados)
+
+É o modelo mais comum e considerado o ideal.
+Nele, desenvolvedores e profissionais de operações trabalham juntos desde o planejamento até a entrega do software.
+
+Características:
+
+Comunicação constante
+
+Menos barreiras entre equipes
+
+Entregas mais rápidas e contínuas
+
+Uso forte de automação
+<br>
+
+2. Estrutura com Equipe DevOps Centralizada
+
+Há uma equipe especializada apenas em DevOps, responsável por criar ferramentas, automações e pipelines. Os times de desenvolvimento e operações usam esses recursos prontos.
+
+Características:
+
+Padronização na empresa
+
+Equipe dedicada para automação e CI/CD
+
+Reduz conflitos entre Dev e Ops
+<br>
+
+3. Estrutura Automação-First
+
+Focada em automatizar tudo que for possível: testes, deploy, provisionamento, monitoramento e integrações.
+
+Características:
+
+Redução de falhas humanas
+
+Pipeline eficiente e repetível
+
+Entregas consistentes e previsíveis
+<br>
+
+4. Estrutura de Times Independentes (You Build It, You Run It)
+
+Cada equipe cuida do ciclo completo do software: desenvolvimento, testes, deploy e manutenção.
+
+Características:
+
+Alta autonomia
+
+Muito usada em empresas como Amazon
+
+A equipe é dona do produto
+<br>
+
+5. Estrutura SRE (Site Reliability Engineering)
+
+Inspirada no Google, onde engenheiros SRE compartilham responsabilidade com desenvolvimento para manter o sistema estável.
+
+Características:
+
+Foco em confiabilidade do sistema
+
+Uso de SLIs, SLOs e métricas
+
+Mistura de dev com ops de forma avançada
+
+Por que as estruturas do DevOps são importantes?
+
+Porque elas definem como os times colaboram. Quando bem organizadas, permitem:
+
+Reduzir tempo de entrega
+
+Aumentar qualidade e segurança
+
+Melhorar monitoramento
+
+Criar feedbacks rápidos
+
+Automatizar processos manuais
+
+DevOps não é só ferramenta: é cultura e organização.</p>
+<img src="https://fia.com.br/wp-content/uploads/2021/03/devOps-como-funciona.jpg" alt="imagem" width="700">
+</p>
+
+            <h2 id="ferramentas">Ferramentas do DevOps</h2>
+            <p>
+1. Controle de Versão
+
+Usado para gerenciar código e rastrear alterações.
+
+Principais ferramentas:
+
+Git – o mais usado no mundo, base para GitHub e GitLab.
+
+GitHub – plataforma com repositórios, issues e ações CI/CD.
+
+GitLab – alternativa completa, com CI/CD integrado.
+
+Bitbucket – integração forte com equipes Atlassian (Jira).
+<br>
+  
+
+2. Integração Contínua (CI)
+
+Automatiza testes e verificações sempre que o código é alterado.
+
+Ferramentas de CI:
+
+Jenkins – um dos mais famosos, altamente personalizável.
+
+GitHub Actions – nativo do GitHub, fácil de usar.
+
+GitLab CI/CD – pipelines poderosos e integrados.
+
+CircleCI
+
+Travis CI.
+<br>
+
+
+3. Entrega e Deploy Contínuo (CD)
+
+Automatiza o envio do software para ambientes de teste, homologação ou produção.
+
+Ferramentas de CD:
+
+ArgoCD – muito usado com Kubernetes.
+
+Spinnaker
+
+Jenkins X
+
+Octopus Deploy.
+<br>
+
+
+4. Contêineres
+
+Ferramentas que empacotam aplicações com tudo o que elas precisam para rodar.
+
+Principais:
+
+Docker – padrão da indústria para contêineres.
+
+Podman – alternativa mais segura ao Docker.
+<br>
+
+
+5. Orquestração de Contêineres
+
+Gerenciam vários contêineres, escalam aplicações e controlam deploys.
+
+Principais:
+
+Kubernetes (K8s) – o mais utilizado no mundo.
+
+Docker Swarm – mais simples, mas com menos recursos.
+
+OpenShift (Red Hat) – uma plataforma completa baseada em Kubernetes.
+<br>
+
+6. Infraestrutura como Código (IaC)
+
+
+Automatiza a criação e configuração de servidores, redes e máquinas virtuais.
+
+Ferramentas IaC:
+
+Terraform – cria infraestrutura em qualquer nuvem.
+
+Ansible – automatiza configurações e deploys.
+
+Pulumi – IaC usando linguagens tradicionais (Python, TS).
+
+CloudFormation – IaC da AWS.
+<br>
+
+7. Monitoramento e Observabilidade
+
+
+Acompanham o desempenho do sistema, geram alertas e ajudam a resolver problemas.
+
+Ferramentas:
+
+Prometheus – monitora métricas.
+
+Grafana – cria dashboards.
+
+Elastic Stack (ELK) – logs e buscas (Elasticsearch, Logstash, Kibana).
+
+Datadog
+
+New Relic
+
+Zabbix.
+<br>
+8. Logs e Rastreamento
+
+
+Analisam logs e detectam problemas em produção.
+
+Principais:
+
+ELK Stack
+
+Graylog
+
+Splunk.
+<br>
+
+
+9. Gerenciamento de Configuração
+
+Mantém ambientes padronizados e evita diferenças entre produção e desenvolvimento.
+
+Ferramentas:
+
+Chef,
+
+Puppet,ansible...</p>
+
+<img src="https://tbxtech.com.br/wp-content/uploads/2024/03/1_8Xv78z4C5lG47ez4tGGwiw-1024x596.webp." alt="imagem" width="700">
+
+
+            <h2 id="automacao">Automação</h2>
+            <p>   <p>A automação é considerada o coração do DevOps. Sem ela, não existe DevOps moderno. Ela é responsável por transformar processos manuais, demorados e propensos a erros em fluxos automáticos, rápidos e confiáveis.
+
+No DevOps, automação significa permitir que tarefas aconteçam sozinhas, desencadeadas por eventos (como um push no Git), sem que alguém precise executar manualmente.
+
+Isso cria um ciclo de desenvolvimento e operação contínuo, onde o software está sempre sendo testado, validado, construído e implantado.
+
+Por que a automação é essencial no DevOps?
+
+Antes da automação, as equipes trabalhavam de forma lenta e isolada:
+
+Desenvolvedores entregavam grandes pacotes de código.
+
+Operações tinham que configurar servidores manualmente.
+
+Deploys eram longos, arriscados e feitos de madrugada.
+
+Qualquer erro quebrava todo o sistema.
+
+A automação eliminou esse cenário, trazendo:
+<br>
+
+✔ Menos erros humanos
+
+A maior parte dos erros de produção vem de processos manuais.
+
+<br>
+✔ Velocidade nas entregas
+
+Pipelines automatizados podem rodar centenas de vezes por dia.
+<br>
+
+✔ Feedback imediato
+
+O sistema avisa em segundos se algo deu errado.
+<br>
+✔ Redução de custos
+
+Menos retrabalho = menor gasto de tempo e recursos.</p>
+<img src="https://www.keysight.com/content/dam/keysight/en/img/soln/network-test/ixia/automation-/automation-solution-/devops.jpg?wid=388&hei=261" alt="imagem" width="700">
+
+            <h2 id="testes">Testes</h2>
+            <p>
+Os testes em DevOps são uma parte fundamental do processo de Integração Contínua/Entrega Contínua (CI/CD), visando garantir a qualidade, velocidade e confiabilidade na entrega de software. Em vez de serem uma etapa isolada no final, os testes são integrados desde o início do ciclo de desenvolvimento, seguindo a filosofia de "testar cedo e testar frequentemente" (shift-left).
+<br>
+Automação é a Chave 🤖
+A automação de testes é crucial no DevOps. Ela permite que os testes sejam executados de forma rápida e consistente a cada alteração de código, removendo redundâncias e facilitando a colaboração entre as equipes de desenvolvimento (Dev) e operações (Ops).
+<br>
+Velocidade: Testes automatizados não levam dias ou semanas, permitindo lançamentos mais frequentes.
+<br>
+Confiabilidade: A execução constante dos testes no pipeline de CI/CD ajuda a detectar erros mais cedo, reduzindo erros de produção.
+<br>
+Foco Estratégico: Não se deve buscar 100% de automação, mas sim automatizar as áreas que trarão maior valor e benefício ao processo.</p>
+<img src="https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcQQe-aL6oYSPm9GdbK5OvF8C2CigDWcFrCp_IZ5X5yP_EiexsrXpOW8ib93Yxp4l85WgkLcpWgzBUYl-x6ue209bBQIHQey9rmln7EhhjKG0aLsKVg" alt="imagem" width="700">
+</p>
+
+            <h2 id="seguranca">Segurança</h2>
+            <p>Segurança em DevOps é o conjunto de práticas que integra proteção, monitoramento e prevenção em todas as etapas do desenvolvimento de software. Em vez de verificar a segurança só no final, ela é aplicada desde o início, acompanhando o código, os testes, as automações e o ambiente de produção. Isso significa analisar vulnerabilidades logo que o código é escrito, controlar acessos de forma rigorosa, criptografar dados, configurar corretamente servidores e pipelines e monitorar continuamente o sistema para detectar ameaças rapidamente. O objetivo é garantir que o software seja confiável, resistente a ataques e que possa evoluir com rapidez sem comprometer a proteção das informações.</p>
+            <img src="https://encrypted-tbn3.gstatic.com/licensed-image?q=tbn:ANd9GcQOU5xOTbGEYdoA3jONaBNK_KygVKYHccUx6EX7DQl7zSBm7qAj3LEaMVM8uAOjkAfnWXKUF4vMygrv5bnOokfVbV8418E4D0ij4aqLYsE16t-M0zQ" alt="imagem" width="700">
+           </p>
+
+            <h2 id="observabilidade">Capacidade de Observação</h2>
+            <p>A Observabilidade é a capacidade de inferir o estado interno de um sistema complexo apenas analisando os dados que ele expõe (sua telemetria). Em outras palavras, é o quão bem você pode entender o que está acontecendo dentro do seu software e infraestrutura, sem a necessidade de fazer deploy de novos códigos ou ferramentas.<br>
+
+Enquanto o Monitoramento informa se o sistema está funcionando (usando métricas pré-definidas para problemas conhecidos), a Observabilidade permite que você explore e diagnostique problemas que você nunca viu antes (problemas desconhecidos).<br> É a base para a engenharia de confiabilidade (SRE) e para a resolução rápida de incidentes em ambientes modernos e distribuídos.
+
+A Base: Instrumentação do Sistema
+A Observabilidade começa com a instrumentação do código e da infraestrutura. Isso significa que, em vez de depender apenas de dados externos (black-box), o próprio sistema é projetado para emitir dados ricos sobre seu próprio desempenho e comportamento interno (white-box).<br>
+
+A Teoria da Observabilidade, vinda da Engenharia de Controle, afirma que a observabilidade é alcançada se o estado interno do sistema puder ser determinado a partir de suas saídas externas. No mundo do software, essas "saídas" são os três pilares da telemetria.
+
+Os Três Pilares da Observabilidade (A Trindade da Telemetria)
+Para ser verdadeiramente observável, um sistema deve gerar e correlacionar os seguintes tipos de dados:</p>
+<img src="https://annelisegripp.com.br/wp-content/uploads/2019/09/CulturaDvOp1.jpg" alt="imagem" width="700"></p>
+<footer> 
+        <h1>Nossa cultura é DevOps: colaboração e excelência em TI.@2025 </h1>
+</footer>  
+        </div>
+
+        <!-- ---------- SIDEBAR À DIREITA ---------- -->
+        <div class="sidebar">
+            <div class="section">
+                <h3>Artigos</h3>
+                <ul>
+                    <li><a href="#principios">Princípios de DevOps</a></li>
+                    <li><a href="#estruturas">Estruturas de DevOps</a></li>
+                    <li><a href="#ferramentas">Ferramentas do DevOps</a></li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h3>Tutoriais</h3>
+                <ul>
+                    <li><a href="#automacao">Automação</a></li>
+                    <li><a href="#testes">Testes</a></li>
+                    <li><a href="#seguranca">Segurança</a></li>
+                </ul>
+            </div>
+
+            <div class="section">
+                </ul>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
